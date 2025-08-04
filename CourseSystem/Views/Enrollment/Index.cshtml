@@ -1,0 +1,26 @@
+﻿@model List<Enrollment>
+
+    <div class="container">
+    <table class="table">
+        <thead>
+            <tr>
+                
+                <th scope="col">Course Name</th>
+                <th scope="col">Student Name</th>
+                <th scope="col">Enroll Date</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var item in Model)
+            {
+                <tr>
+                    
+                    <td>@item.Course.Title</td>
+                    <td>@item.Student.Name</td>
+                    <td>@item.EnrollmentDate</td>
+                </tr>
+            }
+           
+        </tbody>
+    </table>
+    </div>

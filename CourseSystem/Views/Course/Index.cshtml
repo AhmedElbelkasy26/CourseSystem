@@ -1,0 +1,19 @@
+﻿@model List<Course>
+
+<div class="container">
+    <div class="row">
+        @foreach (var item in Model)
+        {
+           <div class="col-4">
+                <div class="card" style="width: 18rem;">
+                    <img src="~/Images/course/@item.ImgUrl " height="250" class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">@item.Title</h5>
+                        <p class="card-text">@item.Description</p>
+                        <a href="/Enrollment/Enroll/@item.Id" class="btn btn-primary">Enroll</a>
+                    </div>
+                </div>
+           </div> 
+        }
+    </div>
+</div>
